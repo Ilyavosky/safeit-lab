@@ -4,12 +4,15 @@
   <img src="logo.png" alt="Logo de SafeIT" width="120">
 </p>
 
-![Vista previa de safeit-lab](preview.png)
+![Interfaz de SafeIT funcionando](preview.png)
+
+![Flujo de safeit-lab](flujo.png)
 
 | Recurso | Ruta en el repositorio | URL |
 |---|---|---|
 | Logo | `/logo.png` | https://raw.githubusercontent.com/Ilyavosky/safeit-lab/main/logo.png |
-| Vista previa | `/preview.png` | https://raw.githubusercontent.com/Ilyavosky/safeit-lab/main/preview.png |
+| Vista previa (interfaz funcionando) | `/preview.png` | https://raw.githubusercontent.com/Ilyavosky/safeit-lab/main/preview.png |
+| Flujo | `/flujo.png` | https://raw.githubusercontent.com/Ilyavosky/safeit-lab/main/flujo.png |
 
 Tres objetivos de laboratorio con fallos de seguridad deliberados para probar SafeIT. Es una sola app sin dependencias (solo Python 3.13) que cambia de comportamiento según la variable `LAB_PROFILE`. Se despliega como tres servicios de Railway desde el mismo repo.
 
