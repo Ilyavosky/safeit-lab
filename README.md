@@ -1,5 +1,16 @@
 # SafeIT Lab
 
+<p align="center">
+  <img src="logo.png" alt="Logo de SafeIT" width="120">
+</p>
+
+![Vista previa de safeit-lab](preview.png)
+
+| Recurso | Ruta en el repositorio | URL |
+|---|---|---|
+| Logo | `/logo.png` | https://raw.githubusercontent.com/Ilyavosky/safeit-lab/main/logo.png |
+| Vista previa | `/preview.png` | https://raw.githubusercontent.com/Ilyavosky/safeit-lab/main/preview.png |
+
 Tres objetivos de laboratorio con fallos de seguridad deliberados para probar SafeIT. Es una sola app sin dependencias (solo Python 3.13) que cambia de comportamiento según la variable `LAB_PROFILE`. Se despliega como tres servicios de Railway desde el mismo repo.
 
 Todo es ficticio: no ejecuta comandos, no lee archivos del servidor, no hace peticiones salientes y no guarda estado. Las respuestas "vulnerables" son texto fijo en memoria. Cada servicio dice en su raíz que es un laboratorio y publica `/.well-known/security.txt`.
